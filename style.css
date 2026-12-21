@@ -1,0 +1,450 @@
+
+/* =========================
+   الإعدادات العامة
+   ========================= */
+
+* {
+  box-sizing: border-box;
+}
+
+
+body {
+
+  
+  margin: 0;
+
+  
+  min-height: 100vh;
+
+  
+  direction: rtl;
+
+  
+  background: linear-gradient(
+    135deg,
+    #000000,
+    #0e1db3
+  );
+}
+
+
+/* =========================
+   اسم المدينة والتاريخ
+   ========================= */
+
+.city-info {
+
+  
+  color: white;
+
+  
+  margin-right: clamp(
+    20px,
+    5vw,
+    70px
+  );
+
+  
+  padding-top: 20px;
+}
+
+
+#city-name {
+
+  
+  margin: 0;
+
+  
+  font-size: clamp(
+    30px,
+    5vw,
+    50px
+  );
+
+  
+  font-weight: 400;
+}
+
+
+.date {
+
+  
+  margin: 0;
+
+  
+  font-size: clamp(
+    15px,
+    2.5vw,
+    20px
+  );
+
+  
+  font-weight: 200;
+}
+
+
+/* =========================
+   اختيار المدينة
+   ========================= */
+
+.city-select {
+
+  
+  margin-top: 10px;
+}
+
+
+.city-select select {
+
+  
+  width: 220px;
+
+  
+  height: 40px;
+
+  
+  font-size: 20px;
+
+  
+  font-family: Tajawal;
+
+  
+  background: none;
+  
+  
+  color: white;
+
+  
+  padding: 5px;
+
+  
+  border-radius: 20px;
+
+  
+  border: 1px solid #5555a0;
+}
+
+
+/* =========================
+   الخط الفاصل
+   ========================= */
+
+hr {
+
+  /* مسافة من اليمين واليسار */
+  margin: 0 clamp(
+    20px,
+    5vw,
+    70px
+  );
+
+  /* إزالة الإطار الافتراضي */
+  border: none;
+
+  
+  border-top: 2px solid #00dfd8;
+}
+
+
+/* =========================
+   حاوية الكروت
+   ========================= */
+
+.cards-container {
+
+  
+  display: grid;
+
+  /*
+    عمودان:
+
+    العمود الأول = اليمين
+    العمود الثاني = اليسار
+  */
+  grid-template-columns:
+    repeat(
+      2,
+      minmax(120px, 150px)
+    );
+
+  /* وضع الكروت في المنتصف */
+  justify-content: center;
+
+  /* توسيط الكروت */
+  align-items: center;
+
+  /* المسافة بين العمودين */
+  column-gap: clamp(
+    45px,
+    10vw,
+    90px
+  );
+
+  /* المسافة بين الصفوف */
+  row-gap: clamp(
+    40px,
+    7vw,
+    65px
+  );
+
+  /* المسافة فوق الكروت */
+  margin-top: clamp(
+    60px,
+    8vw,
+    90px
+  );
+
+  
+  padding: 0 20px;
+}
+
+
+/* =========================
+   شكل نقطة الماء
+   ========================= */
+
+
+.card {
+
+
+width: clamp(
+110px,
+18vw,
+150px
+);
+
+
+height: clamp(
+110px,
+18vw,
+150px
+);
+
+
+background-color: white;
+
+
+border-radius:
+50% 50% 50% 0;
+
+
+transform: rotate(-45deg);
+
+
+overflow: hidden;
+
+
+box-shadow:
+0 6px 10px rgb(
+12,
+6,
+58
+);
+}
+
+/* =========================
+   محتوى نقطة الماء
+   ========================= */
+
+.card-content {
+
+  
+  width: 100%;
+
+  
+  height: 100%;
+
+
+  
+  transform: rotate(45deg);
+
+  
+  display: flex;
+
+  
+  flex-direction: column;
+}
+
+
+/* =========================
+   اسم الصلاة
+   ========================= */
+
+.header {
+
+  
+  height: 50%;
+
+  
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  
+  background: linear-gradient(
+    135deg,
+    #1bdef1,
+    #1b5bf1
+  );
+}
+
+
+.header h3 {
+
+  
+  margin: 0;
+
+
+  font-size: clamp(
+    15px,
+    2.5vw,
+    20px
+  );
+}
+
+
+/* =========================
+   وقت الصلاة
+   ========================= */
+
+.body {
+
+  
+  height: 50%;
+
+  
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+}
+
+
+.time {
+
+  
+  margin: 0;
+
+
+  font-size: clamp(
+    17px,
+    3vw,
+    20px
+  );
+}
+
+
+/* =========================
+   ترتيب الكروت
+   ========================= */
+
+
+/* الفجر - أعلى اليمين */
+
+.fajr {
+
+  grid-column: 1;
+
+  grid-row: 1;
+}
+
+
+/* العصر - وسط اليمين */
+
+.asr {
+
+  grid-column: 1;
+
+  grid-row: 2;
+}
+
+
+/* العشاء - أسفل اليمين */
+
+.isha {
+
+  grid-column: 1;
+
+  grid-row: 3;
+}
+
+
+/* الظهر - أعلى اليسار */
+
+.dhuhr {
+
+  grid-column: 2;
+
+  grid-row: 1;
+}
+
+
+/* المغرب - وسط اليسار */
+
+.maghrib {
+
+  grid-column: 2;
+
+  grid-row: 2;
+}
+
+
+/* الشروق - أسفل اليسار */
+
+.sunrise {
+
+  grid-column: 2;
+
+  grid-row: 3;
+}
+
+
+/* =========================
+   الشاشات الصغيرة
+   ========================= */
+
+@media (max-width: 450px) {
+
+
+  /* تصغير المسافة بين الأعمدة */
+
+  .cards-container {
+
+    column-gap: 30px;
+
+    row-gap: 40px;
+
+    padding: 0 10px;
+  }
+
+
+  /* تصغير نقاط الماء */
+
+  .card {
+
+    width: 105px;
+
+    height: 105px;
+  }
+
+
+  /* تصغير اسم الصلاة */
+
+  .header h3 {
+
+    font-size: 16px;
+  }
+
+
+  /* تصغير الوقت */
+
+  .time {
+
+    font-size: 17px;
+  }
+
+}
+
